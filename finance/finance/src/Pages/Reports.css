@@ -1,0 +1,289 @@
+/* Reports.css */
+.reports-page {
+  padding: 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.reports-header {
+  margin-bottom: 30px;
+}
+
+.reports-header h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 5px;
+}
+
+.reports-header p {
+  color: #666;
+  font-size: 1.1rem;
+}
+
+/* Карточки */
+.settings-card,
+.export-card,
+.preview-card,
+.history-card {
+  border: none;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  margin-bottom: 20px;
+}
+
+.settings-card .card-header,
+.export-card .card-header,
+.preview-card .card-header,
+.history-card .card-header {
+  background: white;
+  border-bottom: 1px solid #e9ecef;
+  padding: 20px;
+}
+
+.settings-card .card-title,
+.export-card .card-title,
+.preview-card .card-title,
+.history-card .card-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Пресеты дат */
+.date-presets {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+}
+
+.date-presets .btn {
+  border-radius: 8px;
+  padding: 5px 10px;
+  font-size: 0.85rem;
+}
+
+/* Настройки отчета */
+.report-options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 10px;
+}
+
+/* Экспорт */
+.export-buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.export-buttons .btn {
+  flex: 1;
+  padding: 12px;
+  font-size: 1rem;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+/* Предпросмотр */
+.preview-card .card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.report-meta {
+  display: flex;
+  gap: 20px;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.report-date,
+.report-count {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* Статистика предпросмотра */
+.stats-preview {
+  margin-bottom: 30px;
+}
+
+.stat-preview {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  height: 100%;
+}
+
+.stat-preview.income {
+  border-top: 4px solid #4CAF50;
+}
+
+.stat-preview.expense {
+  border-top: 4px solid #F44336;
+}
+
+.stat-preview.balance {
+  border-top: 4px solid #2196F3;
+}
+
+.stat-preview .stat-label {
+  font-size: 0.95rem;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.stat-preview .stat-value {
+  font-size: 1.8rem;
+  font-weight: 700;
+  font-family: 'SF Mono', monospace;
+}
+
+.stat-preview .positive {
+  color: #4CAF50;
+}
+
+.stat-preview .negative {
+  color: #F44336;
+}
+
+/* Транзакции предпросмотр */
+.transactions-preview,
+.categories-preview {
+  margin-bottom: 25px;
+}
+
+.transactions-preview h5,
+.categories-preview h5 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.more-transactions {
+  text-align: center;
+  padding: 10px;
+  color: #666;
+  font-style: italic;
+  background: #f8f9fa;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+/* Пустой отчет */
+.empty-report {
+  border: 2px dashed #dee2e6;
+  background: #f8f9fa;
+  text-align: center;
+  padding: 50px 20px;
+  border-radius: 16px;
+}
+
+.empty-icon {
+  font-size: 4rem;
+  margin-bottom: 20px;
+  opacity: 0.5;
+}
+
+.empty-report h3 {
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.empty-report p {
+  color: #888;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+/* История отчетов */
+.status-active {
+  background: rgba(76, 175, 80, 0.1);
+  color: #4CAF50;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.history-card .btn-sm {
+  padding: 3px 10px;
+  font-size: 0.85rem;
+}
+
+/* Темная тема */
+@media (prefers-color-scheme: dark) {
+  .reports-header p {
+    color: #aaa;
+  }
+  
+  .settings-card,
+  .export-card,
+  .preview-card,
+  .history-card {
+    background: #2d2d2d;
+  }
+  
+  .settings-card .card-header,
+  .export-card .card-header,
+  .preview-card .card-header,
+  .history-card .card-header {
+    background: #2d2d2d;
+    border-color: #444;
+  }
+  
+  .settings-card .card-title,
+  .export-card .card-title,
+  .preview-card .card-title,
+  .history-card .card-title {
+    color: white;
+  }
+  
+  .report-options {
+    background: #3d3d3d;
+  }
+  
+  .stat-preview {
+    background: #3d3d3d;
+  }
+  
+  .stat-preview .stat-label {
+    color: #aaa;
+  }
+  
+  .transactions-preview h5,
+  .categories-preview h5 {
+    color: white;
+  }
+  
+  .empty-report {
+    background: #3d3d3d;
+    border-color: #444;
+  }
+  
+  .empty-report h3 {
+    color: #aaa;
+  }
+  
+  .empty-report p {
+    color: #888;
+  }
+}

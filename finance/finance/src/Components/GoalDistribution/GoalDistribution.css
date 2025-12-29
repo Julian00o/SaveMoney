@@ -1,0 +1,269 @@
+/* GoalDistribution.css */
+.goal-distribution-summary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 15px rgba(103, 126, 234, 0.3);
+}
+
+.goal-distribution-summary h5 {
+  margin: 0 0 10px 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.goal-distribution-summary p {
+  margin: 0;
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+.summary-positive {
+  color: #4CAF50 !important;
+  font-weight: 600;
+}
+
+.summary-negative {
+  color: #FF5252 !important;
+  font-weight: 600;
+}
+
+.quick-distribute {
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #e9ecef;
+}
+
+.quick-distribute p {
+  margin: 0 0 10px 0;
+  font-weight: 500;
+  color: #495057;
+}
+
+.quick-distribute-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.quick-distribute-buttons .btn {
+  flex: 1;
+  min-width: 120px;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+  border-width: 2px;
+}
+
+.quick-distribute-buttons .btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.quick-distribute-buttons .btn-outline-primary {
+  color: #667eea;
+  border-color: #667eea;
+}
+
+.quick-distribute-buttons .btn-outline-primary:hover {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-color: transparent;
+  color: white;
+}
+
+.goal-distribution-section-title {
+  color: #333;
+  font-weight: 600;
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.goal-distribution-item {
+  background: white;
+  border: 1px solid #e9ecef;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 12px;
+  transition: all 0.3s ease;
+}
+
+.goal-distribution-item:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transform: translateX(5px);
+}
+
+.goal-distribution-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 15px;
+}
+
+.goal-distribution-item-title {
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.goal-distribution-item-progress {
+  font-size: 0.85rem;
+  color: #6c757d;
+}
+
+.goal-distribution-item-amount {
+  background: linear-gradient(135deg, #4CAF50 0%, #2E7D32 100%);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+
+.goal-distribution-item-inputs {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+  align-items: center;
+}
+
+.goal-distribution-item-inputs .form-control {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 2px solid #dee2e6;
+  transition: all 0.3s ease;
+}
+
+.goal-distribution-item-inputs .form-control:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(103, 126, 234, 0.1);
+}
+
+.percentage-input {
+  width: 80px;
+  text-align: center;
+}
+
+/* Индикаторы прогресса */
+.progress-indicator {
+  height: 6px;
+  background: #e9ecef;
+  border-radius: 3px;
+  margin-top: 8px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #4CAF50, #2E7D32);
+  border-radius: 3px;
+  transition: width 0.3s ease;
+}
+
+/* Стили модального окна */
+.modal-content {
+  border-radius: 16px;
+  overflow: hidden;
+  border: none;
+}
+
+.modal-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-bottom: none;
+  padding: 20px 30px;
+}
+
+.modal-title {
+  font-weight: 600;
+  font-size: 1.3rem;
+}
+
+.modal-body {
+  padding: 30px;
+  background: #f8f9fa;
+}
+
+.modal-footer {
+  background: white;
+  border-top: 1px solid #e9ecef;
+  padding: 20px 30px;
+}
+
+/* Анимации */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.modal-content {
+  animation: slideIn 0.3s ease-out;
+}
+
+/* Темная тема */
+@media (prefers-color-scheme: dark) {
+  .modal-content {
+    background: #2d2d2d;
+    color: #fff;
+  }
+  
+  .modal-header {
+    background: linear-gradient(135deg, #4a5568 0%, #2d3748 100%);
+  }
+  
+  .modal-body {
+    background: #1a1a1a;
+  }
+  
+  .modal-footer {
+    background: #2d2d2d;
+    border-top-color: #444;
+  }
+  
+  .goal-distribution-item {
+    background: #3d3d3d;
+    border-color: #444;
+  }
+  
+  .quick-distribute {
+    background: #3d3d3d;
+    border-color: #444;
+  }
+  
+  .goal-distribution-section-title {
+    color: #fff;
+    border-bottom-color: #444;
+  }
+  
+  .goal-distribution-item-title {
+    color: #fff;
+  }
+  
+  .goal-distribution-item-progress {
+    color: #aaa;
+  }
+  
+  .goal-distribution-item-inputs .form-control {
+    background: #4d4d4d;
+    border-color: #555;
+    color: #fff;
+  }
+  
+  .goal-distribution-item-inputs .form-control:focus {
+    border-color: #667eea;
+    background: #4d4d4d;
+  }
+}

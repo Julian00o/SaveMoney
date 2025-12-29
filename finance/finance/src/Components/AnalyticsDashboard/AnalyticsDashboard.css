@@ -1,0 +1,435 @@
+/* AnalyticsDashboard.css */
+.analytics-dashboard {
+  background: white;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  margin-bottom: 30px;
+}
+
+.analytics-dashboard.empty {
+  text-align: center;
+  padding: 50px 20px;
+  background: #f8f9fa;
+  border: 2px dashed #dee2e6;
+}
+
+.empty-icon {
+  font-size: 4rem;
+  margin-bottom: 20px;
+  opacity: 0.5;
+}
+
+.analytics-dashboard.empty h4 {
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.analytics-dashboard.empty p {
+  color: #888;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+/* Заголовок */
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.dashboard-header h3 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #333;
+  margin: 0;
+}
+
+.dashboard-controls {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.filter-buttons,
+.view-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.filter-buttons .btn,
+.view-buttons .btn {
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* Быстрая статистика */
+.quick-stats {
+  margin-bottom: 30px;
+}
+
+.stat-card {
+  border: none;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.stat-card .card-body {
+  padding: 20px;
+  text-align: center;
+}
+
+.stat-icon {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  display: inline-block;
+  width: 60px;
+  height: 60px;
+  line-height: 60px;
+  border-radius: 50%;
+  background: #f8f9fa;
+}
+
+.stat-icon.income {
+  color: #4CAF50;
+  background: rgba(76, 175, 80, 0.1);
+}
+
+.stat-icon.expense {
+  color: #F44336;
+  background: rgba(244, 67, 54, 0.1);
+}
+
+.stat-icon.balance {
+  color: #2196F3;
+  background: rgba(33, 150, 243, 0.1);
+}
+
+.stat-icon.savings {
+  color: #FF9800;
+  background: rgba(255, 152, 0, 0.1);
+}
+
+.stat-card .card-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.stat-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  font-family: 'SF Pro Display', sans-serif;
+  margin: 0;
+}
+
+.stat-value.positive {
+  color: #4CAF50;
+}
+
+.stat-value.negative {
+  color: #F44336;
+}
+
+/* Карточки графиков */
+.charts-row {
+  margin-bottom: 30px;
+}
+
+.chart-card {
+  border: none;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  height: 100%;
+}
+
+.chart-card .card-header {
+  background: white;
+  border-bottom: 1px solid #e9ecef;
+  padding: 20px;
+}
+
+.chart-card .card-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+}
+
+.chart-card .card-body {
+  padding: 20px;
+}
+
+/* Цели */
+.goals-card {
+  border: none;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  margin-bottom: 30px;
+}
+
+.goals-card .card-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-bottom: none;
+  padding: 20px;
+}
+
+.goals-card .card-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.goal-item {
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 12px;
+  border: 1px solid #e9ecef;
+  transition: all 0.3s ease;
+}
+
+.goal-item:hover {
+  background: white;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.goal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.goal-title {
+  font-weight: 600;
+  color: #333;
+  font-size: 1.1rem;
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.goal-progress-text {
+  font-weight: 700;
+  color: #4CAF50;
+  font-size: 1.1rem;
+  min-width: 60px;
+  text-align: right;
+}
+
+.goal-progress-bar {
+  height: 10px;
+  margin-bottom: 15px;
+}
+
+.goal-amounts {
+  display: flex;
+  justify-content: space-between;
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.goal-amounts span:first-child {
+  color: #333;
+  font-weight: 600;
+}
+
+.goal-amounts span:last-child {
+  color: #333;
+  font-weight: 600;
+}
+
+/* Категории */
+.categories-card {
+  border: none;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.categories-card .card-header {
+  background: white;
+  border-bottom: 1px solid #e9ecef;
+  padding: 20px;
+}
+
+.categories-card .card-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.categories-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.category-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 12px;
+  border: 1px solid #e9ecef;
+  transition: all 0.3s ease;
+}
+
+.category-item:hover {
+  background: white;
+  transform: translateX(5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.category-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex: 1;
+}
+
+.category-color {
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+}
+
+.category-name {
+  font-weight: 500;
+  color: #333;
+  font-size: 1rem;
+}
+
+.category-value {
+  font-weight: 700;
+  color: #333;
+  font-family: 'SF Pro Display', sans-serif;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .analytics-dashboard {
+    padding: 20px 15px;
+  }
+  
+  .dashboard-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .dashboard-controls {
+    flex-direction: column;
+  }
+  
+  .filter-buttons,
+  .view-buttons {
+    justify-content: center;
+  }
+  
+  .goal-item {
+    margin-bottom: 15px;
+  }
+}
+
+/* Темная тема */
+@media (prefers-color-scheme: dark) {
+  .analytics-dashboard {
+    background: #2d2d48;
+  }
+  
+  .analytics-dashboard.empty {
+    background: #3d3d5a;
+    border-color: #444;
+  }
+  
+  .dashboard-header h3 {
+    color: white;
+  }
+  
+  .stat-card {
+    background: #3d3d5a;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  }
+  
+  .stat-icon {
+    background: #4d4d6a;
+  }
+  
+  .stat-card .card-title {
+    color: #ccc;
+  }
+  
+  .chart-card {
+    background: #3d3d5a;
+  }
+  
+  .chart-card .card-header {
+    background: #3d3d5a;
+    border-color: #444;
+  }
+  
+  .chart-card .card-title {
+    color: white;
+  }
+  
+  .goals-card .card-header {
+    background: linear-gradient(135deg, #4a5568 0%, #2d3748 100%);
+  }
+  
+  .goal-item {
+    background: #4d4d6a;
+    border-color: #555;
+  }
+  
+  .goal-title {
+    color: white;
+  }
+  
+  .categories-card {
+    background: #3d3d5a;
+  }
+  
+  .categories-card .card-header {
+    background: #3d3d5a;
+    border-color: #444;
+  }
+  
+  .categories-card .card-title {
+    color: white;
+  }
+  
+  .category-item {
+    background: #4d4d6a;
+    border-color: #555;
+  }
+  
+  .category-name {
+    color: white;
+  }
+  
+  .category-value {
+    color: white;
+  }
+}

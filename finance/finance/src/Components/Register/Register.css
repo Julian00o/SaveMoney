@@ -1,0 +1,479 @@
+.register-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  animation: gradient 15s ease infinite;
+  background-size: 400% 400%;
+}
+
+@keyframes gradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.register-card {
+  background: white;
+  border-radius: 24px;
+  padding: 40px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+  width: 100%;
+  max-width: 480px;
+  animation: slideUp 0.6s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.register-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.register-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.register-logo span {
+  font-size: 2.5rem;
+}
+
+.register-logo h1 {
+  color: #333;
+  font-weight: 800;
+  font-size: 2rem;
+  margin: 0;
+  background: linear-gradient(45deg, #667eea, #764ba2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.register-title {
+  color: #333;
+  font-weight: 700;
+  font-size: 1.8rem;
+  margin: 10px 0;
+}
+
+.register-subtitle {
+  color: #666;
+  font-size: 1rem;
+  margin: 0;
+}
+
+/* Оповещения */
+.register-alert {
+  border-radius: 12px;
+  border: none;
+  padding: 15px 20px;
+  margin-bottom: 25px;
+  animation: fadeIn 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.register-alert.success {
+  background: linear-gradient(45deg, #4CAF50, #45a049);
+  color: white;
+}
+
+.alert-icon {
+  font-size: 1.2rem;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Аватары */
+.avatar-section {
+  margin-bottom: 25px;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 16px;
+}
+
+.avatar-label {
+  display: block;
+  color: #333;
+  font-weight: 600;
+  margin-bottom: 15px;
+  font-size: 1rem;
+}
+
+.avatar-grid {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.avatar-option {
+  width: 40px;
+  height: 40px;
+  border: 2px solid #e0e0e0;
+  border-radius: 50%;
+  background: white;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar-option:hover {
+  transform: scale(1.1);
+  border-color: #667eea;
+}
+
+.avatar-option.selected {
+  border-color: #667eea;
+  background: #667eea20;
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+.current-avatar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: center;
+}
+
+.avatar-preview {
+  font-size: 1.8rem;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #667eea20;
+  border-radius: 50%;
+}
+
+/* Форма */
+.form-label-icon {
+  margin-right: 8px;
+  font-size: 1.1rem;
+}
+
+.form-input {
+  border-radius: 12px;
+  border: 2px solid #e0e0e0;
+  padding: 14px 16px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.form-input:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.2);
+  transform: translateY(-1px);
+}
+
+.form-input:disabled {
+  background: #f5f5f5;
+  cursor: not-allowed;
+}
+
+/* Пароль */
+.password-input-wrapper {
+  position: relative;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #666;
+  padding: 5px;
+  transition: color 0.2s ease;
+}
+
+.password-toggle:hover {
+  color: #667eea;
+}
+
+.password-rules {
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 15px;
+  margin-top: 15px;
+}
+
+.password-rules-title {
+  color: #333;
+  font-weight: 600;
+  margin: 0 0 10px;
+  font-size: 0.9rem;
+}
+
+.password-rules-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.password-rules-list li {
+  color: #666;
+  font-size: 0.85rem;
+  margin: 5px 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.password-rules-list li.valid {
+  color: #4CAF50;
+  font-weight: 500;
+}
+
+/* Кнопка регистрации */
+.register-btn {
+  width: 100%;
+  padding: 16px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(45deg, #667eea, #764ba2);
+  color: white;
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.register-btn:hover:not(:disabled) {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(102, 126, 234, 0.5);
+}
+
+.register-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.btn-icon {
+  font-size: 1.2rem;
+}
+
+.btn-spinner {
+  width: 20px;
+  height: 20px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  border-top-color: white;
+  animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Футер */
+.register-footer {
+  text-align: center;
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+}
+
+.login-link {
+  color: #666;
+  font-size: 1rem;
+  margin-bottom: 20px;
+}
+
+.login-link-btn {
+  color: #667eea;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.login-link-btn:hover {
+  color: #764ba2;
+  text-decoration: underline;
+}
+
+.register-terms {
+  color: #888;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.register-terms a {
+  color: #667eea;
+  text-decoration: none;
+}
+
+.register-terms a:hover {
+  text-decoration: underline;
+}
+
+/* Адаптивность */
+@media (max-width: 576px) {
+  .register-card {
+    padding: 25px;
+  }
+  
+  .register-logo h1 {
+    font-size: 1.8rem;
+  }
+  
+  .register-title {
+    font-size: 1.5rem;
+  }
+  
+  .avatar-grid {
+    grid-template-columns: repeat(6, 1fr);
+  }
+  
+  .avatar-option {
+    width: 35px;
+    height: 35px;
+    font-size: 1rem;
+  }
+  
+  .form-input {
+    padding: 12px 14px;
+  }
+  
+  .register-btn {
+    padding: 14px;
+    font-size: 1rem;
+  }
+}
+
+/* Тёмная тема */
+[data-theme='dark'] .register-container {
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+}
+
+[data-theme='dark'] .register-card {
+  background: #2d2d2d;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+[data-theme='dark'] .register-logo h1,
+[data-theme='dark'] .register-title {
+  color: #e0e0e0;
+}
+
+[data-theme='dark'] .register-subtitle {
+  color: #aaa;
+}
+
+[data-theme='dark'] .avatar-section {
+  background: #3d3d3d;
+}
+
+[data-theme='dark'] .avatar-label {
+  color: #e0e0e0;
+}
+
+[data-theme='dark'] .avatar-option {
+  background: #3d3d3d;
+  border-color: #555;
+}
+
+[data-theme='dark'] .avatar-option.selected {
+  background: #667eea40;
+}
+
+[data-theme='dark'] .form-label-icon {
+  color: #aaa;
+}
+
+[data-theme='dark'] .form-input {
+  background: #3d3d3d;
+  border-color: #555;
+  color: #e0e0e0;
+}
+
+[data-theme='dark'] .form-input:focus {
+  border-color: #8ab4f8;
+  box-shadow: 0 0 0 3px rgba(138, 180, 248, 0.2);
+}
+
+[data-theme='dark'] .form-input:disabled {
+  background: #3d3d3d;
+}
+
+[data-theme='dark'] .password-rules {
+  background: #3d3d3d;
+}
+
+[data-theme='dark'] .password-rules-title {
+  color: #e0e0e0;
+}
+
+[data-theme='dark'] .password-rules-list li {
+  color: #aaa;
+}
+
+[data-theme='dark'] .register-btn {
+  background: linear-gradient(45deg, #8ab4f8, #c58af9);
+}
+
+[data-theme='dark'] .register-footer {
+  border-top-color: #444;
+}
+
+[data-theme='dark'] .login-link {
+  color: #aaa;
+}
+
+[data-theme='dark'] .login-link-btn {
+  color: #8ab4f8;
+}
+
+[data-theme='dark'] .register-terms {
+  color: #888;
+}
+
+[data-theme='dark'] .register-terms a {
+  color: #8ab4f8;
+}
